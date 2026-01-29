@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KNN Result</title>
+</head>
+<body>
+    <h2>KNN Result</h2>
+
+    <form method="POST">
+        <input type="number" name="number" placeholder="Enter marks" required>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if pred %}
+        <h3>Result: {{ pred }}</h3>
+    {% endif %}
+</body>
+</html>
